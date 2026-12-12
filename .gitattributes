@@ -1,0 +1,6 @@
+# Keep GitHub language statistics focused on application source code.
+docs/** linguist-documentation
+frontend/public/assets/** linguist-generated
+frontend/public/*.svg linguist-generated
+*.css linguist-vendored
+*.html linguist-vendored
