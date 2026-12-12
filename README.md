@@ -158,7 +158,7 @@ All endpoints are read-only.
 | `GET /api/skills` | Grouped technical skills |
 | `GET /api/achievements` | Certifications and awards |
 
-When MongoDB is unavailable, the API reports a degraded health state and data endpoints return `503`. The React app then displays its bundled verified fallback content with a visible notice.
+When MongoDB is unavailable, the API reports a degraded health state and serves its bundled verified portfolio content. Adding `MONGO_URI` switches the same endpoints to MongoDB without requiring a frontend change.
 
 ## Commands
 
@@ -186,7 +186,7 @@ Required production variables:
 | Service | Variable | Value |
 | --- | --- | --- |
 | Render | `NODE_ENV` | `production` |
-| Render | `MONGO_URI` | MongoDB Atlas connection string |
+| Render | `MONGO_URI` | Optional MongoDB Atlas connection string |
 | Render | `CLIENT_URL` | Exact Vercel production origin |
 | Vercel | `REACT_APP_API_URL` | Render service URL followed by `/api` |
 | Vercel | `REACT_APP_SITE_URL` | Exact Vercel production origin |

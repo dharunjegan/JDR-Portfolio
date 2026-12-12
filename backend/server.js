@@ -6,9 +6,9 @@ const { connectDatabase } = require("./config/database");
 let server;
 
 async function start() {
-  const connected = await connectDatabase(env.mongoUri);
+  const connected = env.mongoUri ? await connectDatabase(env.mongoUri) : false;
   if (!connected) {
-    console.warn("MongoDB is not connected. Health checks remain available; content endpoints return 503 until MongoDB starts.");
+    console.warn("MongoDB is not connected. The API will serve its verified bundled portfolio content.");
   }
   server = app.listen(env.port, () => console.log(`JDR portfolio API listening on port ${env.port}.`));
 }
