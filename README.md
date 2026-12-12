@@ -2,6 +2,8 @@
 
 A full-stack portfolio for **J. Dharun Reddy**, built with React, Express and MongoDB. The visual system uses bold borders, offset shadows, a warm paper grid and bright cyan, yellow, pink and mint accents. The content is grounded in the supplied résumé and the source code in Dharun's public GitHub repositories.
 
+**Live frontend:** [https://jdr-portfolio-psi.vercel.app](https://jdr-portfolio-psi.vercel.app)
+
 ![Portfolio home page](docs/screenshots/portfolio-home.png)
 
 ![Verified projects section](docs/screenshots/portfolio-projects.png)

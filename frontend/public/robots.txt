@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jdr-portfolio.netlify.app/sitemap.xml
+Sitemap: https://jdr-portfolio-psi.vercel.app/sitemap.xml
 
