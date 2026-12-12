@@ -1,0 +1,331 @@
+﻿[
+    {
+        "title":  "CivicPulse AI",
+        "slug":  "civicpulse-ai",
+        "problem":  "Public complaints need evidence, ownership and a verifiable path to resolution.",
+        "summary":  "An AI-assisted MERN civic complaint platform connecting citizens, officers and field workers through geotagged evidence and accountable workflows.",
+        "features":  [
+                         "Geotagged evidence and duplicate detection",
+                         "Role-based municipal workflow",
+                         "Officer review and citizen confirmation"
+                     ],
+        "technologies":  [
+                             "React 19",
+                             "Node.js",
+                             "Express",
+                             "MongoDB",
+                             "Gemini AI",
+                             "OpenStreetMap"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Full Stack",
+                           "AI/ML",
+                           "Frontend"
+                       ],
+        "image":  "/assets/projects/civicpulse-ai-cover.webp",
+        "imageAlt":  "CivicPulse AI complaint verification workflow",
+        "githubUrl":  "https://github.com/dharunjegan/civicpulse-ai",
+        "liveUrl":  "",
+        "status":  "In Progress",
+        "featured":  true,
+        "displayOrder":  1,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Amazon MERN E-Commerce",
+        "slug":  "amazon-mern-ecommerce",
+        "problem":  "Online stores need connected catalogue, cart, order and inventory operations.",
+        "summary":  "An Amazon-inspired MERN commerce application with product discovery, detailed listings, cart management, order placement and MongoDB inventory tracking.",
+        "features":  [
+                         "Searchable product catalogue",
+                         "Cart and order management",
+                         "MongoDB inventory tracking"
+                     ],
+        "technologies":  [
+                             "React",
+                             "Node.js",
+                             "Express",
+                             "MongoDB",
+                             "Mongoose"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Full Stack",
+                           "Frontend"
+                       ],
+        "image":  "/assets/projects/ecommerce-mern-cover.webp",
+        "imageAlt":  "Amazon-inspired MERN e-commerce workflow",
+        "githubUrl":  "https://github.com/dharunjegan/E-Commerce-Amazon-Mern-Stack",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  2,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Automated Document Verification",
+        "slug":  "automated-document-verification",
+        "problem":  "Manual document review is slow, inconsistent and difficult to track.",
+        "summary":  "A full-stack verification system for secure document submission, validation and structured review through an integrated frontend and backend workflow.",
+        "features":  [
+                         "Document submission workflow",
+                         "Validation and verification states",
+                         "Responsive reviewer experience"
+                     ],
+        "technologies":  [
+                             "JavaScript",
+                             "Frontend",
+                             "Backend",
+                             "Document Processing"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Full Stack"
+                       ],
+        "image":  "/assets/projects/document-verification-cover.svg",
+        "imageAlt":  "Automated document verification system",
+        "githubUrl":  "https://github.com/dharunjegan/Automated-Document-Verification-System",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  3,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Kanban Task Manager",
+        "slug":  "kanban-task-manager",
+        "problem":  "Teams need a clear visual workflow that keeps task state between sessions.",
+        "summary":  "An Angular task-management application developed during the Infosys Springboard internship with draggable columns, workflow tracking and persistent task state.",
+        "features":  [
+                         "Drag-and-drop task organisation",
+                         "Search and workflow tracking",
+                         "Persistent local task state"
+                     ],
+        "technologies":  [
+                             "Angular",
+                             "TypeScript",
+                             "Angular CDK",
+                             "LocalStorage"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Frontend",
+                           "Developer Tools"
+                       ],
+        "image":  "/assets/projects/kanban-task-manager-cover.webp",
+        "imageAlt":  "Kanban task workflow with draggable columns",
+        "githubUrl":  "https://github.com/dharunjegan/Kanban-Web-Task-Manager-Infosys",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  4,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Hand Sign Recognition",
+        "slug":  "hand-sign-recognition",
+        "problem":  "Recognised hand signs should become immediate visual and spoken feedback.",
+        "summary":  "A real-time Python computer-vision system that detects hand gestures, displays the recognised message and provides multilingual voice feedback.",
+        "features":  [
+                         "Real-time gesture recognition",
+                         "On-screen recognised messages",
+                         "Multilingual voice feedback"
+                     ],
+        "technologies":  [
+                             "Python",
+                             "TensorFlow",
+                             "Keras",
+                             "OpenCV"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "AI/ML",
+                           "Python"
+                       ],
+        "image":  "/assets/projects/hand-sign-recognition-cover.webp",
+        "imageAlt":  "Real-time hand sign recognition and voice feedback",
+        "githubUrl":  "https://github.com/dharunjegan/Hand-Sign-Recognition-using-Machine-Learning-At-Python",
+        "liveUrl":  "",
+        "status":  "Prototype",
+        "featured":  true,
+        "displayOrder":  5,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "RoadRush 2D",
+        "slug":  "roadrush-2d",
+        "problem":  "Browser games require smooth rendering, responsive controls and reliable real-time collision logic.",
+        "summary":  "A dependency-free endless racing game built on the browser platform with a custom game loop, car selection, nitro, particles and progressive difficulty.",
+        "features":  [
+                         "Canvas game loop and collision detection",
+                         "Nitro boost and particle effects",
+                         "Mobile controls and persistent high scores"
+                     ],
+        "technologies":  [
+                             "JavaScript",
+                             "HTML5 Canvas",
+                             "CSS3",
+                             "Web Audio API"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Frontend",
+                           "Game Development"
+                       ],
+        "image":  "/assets/projects/roadrush-2d-cover.svg",
+        "imageAlt":  "RoadRush 2D browser racing game",
+        "githubUrl":  "https://github.com/dharunjegan/2D-car-racing-game",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  6,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Python To-Do List",
+        "slug":  "python-todo-list",
+        "problem":  "Daily tasks need a simple interface for dependable create, update and completion flows.",
+        "summary":  "A Python task-management application for adding, viewing, updating and deleting daily tasks through a focused command-line or GUI workflow.",
+        "features":  [
+                         "Task CRUD operations",
+                         "Simple productivity workflow",
+                         "Python-based user interface"
+                     ],
+        "technologies":  [
+                             "Python",
+                             "Task Management",
+                             "Local Storage"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Python",
+                           "Developer Tools"
+                       ],
+        "image":  "/assets/projects/python-todo-cover.svg",
+        "imageAlt":  "Python to-do list task manager",
+        "githubUrl":  "https://github.com/dharunjegan/To-Do-List-App-Python",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  7,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Pet E-Commerce Store",
+        "slug":  "pet-ecommerce-store",
+        "problem":  "Pet shoppers need a clear, responsive way to discover products and offers.",
+        "summary":  "A responsive pet-commerce storefront with category browsing, best-selling products, promotional offers, ratings and shopping interactions.",
+        "features":  [
+                         "Product categories and best sellers",
+                         "Promotions and ratings",
+                         "Responsive shopping interface"
+                     ],
+        "technologies":  [
+                             "HTML5",
+                             "CSS3",
+                             "JavaScript",
+                             "Responsive Design"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Frontend"
+                       ],
+        "image":  "/assets/projects/pet-ecommerce-cover.svg",
+        "imageAlt":  "Responsive pet e-commerce storefront",
+        "githubUrl":  "https://github.com/dharunjegan/Pets-ecommerce-website",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  8,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Supermarket Billing System",
+        "slug":  "supermarket-billing-system",
+        "problem":  "Retail billing needs accurate product management, purchase calculation and invoice generation.",
+        "summary":  "A Java application with backend functionality for managing products, calculating purchases, generating bills and supporting core supermarket operations.",
+        "features":  [
+                         "Product and purchase management",
+                         "Automated bill calculation",
+                         "Integrated retail workflow"
+                     ],
+        "technologies":  [
+                             "Java",
+                             "Backend",
+                             "Billing",
+                             "Data Management"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Java"
+                       ],
+        "image":  "/assets/projects/supermarket-billing-cover.svg",
+        "imageAlt":  "Java supermarket billing and product management system",
+        "githubUrl":  "https://github.com/dharunjegan/SuperMarket-Billing-System-With-Backend-at-Java",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  9,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Restaurant Food Website",
+        "slug":  "restaurant-food-website",
+        "problem":  "Restaurant customers need fast access to menus, promotions, search and reservation information.",
+        "summary":  "A responsive restaurant website with interactive navigation, menu showcases, promotional sections, search and a table-reservation interface.",
+        "features":  [
+                         "Interactive menu showcase",
+                         "Food search and promotions",
+                         "Table reservation interface"
+                     ],
+        "technologies":  [
+                             "HTML5",
+                             "CSS3",
+                             "JavaScript",
+                             "Responsive Design"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Frontend"
+                       ],
+        "image":  "/assets/projects/restaurant-food-cover.svg",
+        "imageAlt":  "Responsive restaurant and food website",
+        "githubUrl":  "https://github.com/dharunjegan/Food-Website",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  10,
+        "visualType":  "generated-cover"
+    },
+    {
+        "title":  "Weather Information System",
+        "slug":  "weather-information-system",
+        "problem":  "Weather data needs to be retrieved, processed and presented through a clear desktop interface.",
+        "summary":  "A Java weather-information application with API integration, backend data processing and an interactive Swing interface for current conditions.",
+        "features":  [
+                         "Real-time weather API integration",
+                         "Backend response processing",
+                         "Interactive Swing interface"
+                     ],
+        "technologies":  [
+                             "Java",
+                             "Swing",
+                             "REST API",
+                             "JSON"
+                         ],
+        "categories":  [
+                           "All Projects",
+                           "Java",
+                           "Developer Tools"
+                       ],
+        "image":  "/assets/projects/weather-system-cover.svg",
+        "imageAlt":  "Java weather information system interface",
+        "githubUrl":  "https://github.com/dharunjegan/JDR-Weather-information-system-Project-",
+        "liveUrl":  "",
+        "status":  "Completed",
+        "featured":  true,
+        "displayOrder":  11,
+        "visualType":  "generated-cover"
+    }
+]

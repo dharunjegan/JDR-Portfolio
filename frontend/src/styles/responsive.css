@@ -1,0 +1,87 @@
+@media (max-width: 1180px) {
+  .checkpoint-nav { display: none; }
+  .site-nav, .section-shell, .footer-inner { width: min(calc(100% - 2.5rem), var(--content)); }
+  .nav-links > a { padding-inline: .48rem; font-size: .8rem; }
+  .hero { gap: 3rem; }
+  .achievement-grid { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 920px) {
+  :root { --nav-height: 60px; }
+  .site-nav-wrap { top: 10px; }
+  .site-nav { min-height: 60px; padding: .4rem .5rem; }
+  .brand-mark { width: 44px; height: 44px; }
+  .menu-button { display: grid; }
+  .nav-links { position: absolute; top: calc(100% + 8px); left: 1.25rem; right: 1.25rem; display: none; align-items: stretch; padding: .85rem; background: var(--yellow); border: 4px solid #000; box-shadow: 7px 7px 0 #000; }
+  .nav-links.is-open { display: grid; }
+  .nav-links > a { justify-content: space-between; border: 2px solid #000; background: #fff; }
+  .nav-links .nav-resume { margin: .35rem 0 0; }
+  .theme-button { margin: .35rem 0 0 auto; }
+  .hero { min-height: auto; grid-template-columns: 1fr; padding-top: 8.5rem; }
+  .hero-copy { max-width: 800px; }
+  .hero-portrait-wrap { justify-self: center; margin-top: 2rem; }
+  .hero-tech { margin-top: 2.5rem; }
+  .hand-note { left: auto; right: 2rem; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .facts-card { transform: none; }
+  .journey-board { grid-template-columns: 1fr; }
+  .journey-timeline-panel { border-right: 0; border-bottom: 4px solid var(--ink); }
+  .journey-map { min-height: 430px; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .skill-card, .skill-card:nth-child(7), .skill-card:nth-child(8) { grid-column: span 1; }
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-card { display: block; }
+  .project-visual { height: auto; min-height: 0; aspect-ratio: 8/5; border-right: 0; border-bottom: 4px solid var(--ink); }
+  .project-visual img { object-fit: cover; object-position: center; }
+  .project-content { padding: 1.35rem; }
+  .footer-inner { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .footer p { text-align: center; }
+}
+
+@media (max-width: 680px) {
+  .section-shell, .site-nav, .footer-inner { width: min(calc(100% - 1.35rem), var(--content)); }
+  .content-section { padding-top: 5.5rem; }
+  .hero { padding-top: 7.4rem; padding-bottom: 3rem; }
+  .hero h1 { font-size: clamp(2.65rem, 13.5vw, 4.6rem); }
+  .hero-role { font-size: .7rem; }
+  .hero-actions { align-items: stretch; }
+  .hero-actions .button { flex: 1 1 46%; }
+  .hero-actions .text-link { flex-basis: 100%; }
+  .hero-portrait-wrap { width: min(90%, 430px); }
+  .floating-card--code { left: -4%; width: 58px; height: 58px; }
+  .floating-card--python { right: -5%; min-width: 66px; padding-inline: .4rem; }
+  .floating-card--node { right: -4%; }
+  .opportunity-sticker { left: -7%; }
+  .hero-tech { gap: .5rem; }
+  .tech-chip { padding: .48rem .6rem; font-size: .7rem; }
+  .section-heading { grid-template-columns: 1fr; gap: 1rem; }
+  .section-label { width: max-content; }
+  .section-heading h2 { font-size: clamp(2.2rem, 11vw, 3.6rem); }
+  .journey-board { border-width: 4px; box-shadow: 7px 7px 0 var(--ink); }
+  .timeline { padding: 1.4rem 1rem 1.4rem 1.35rem; }
+  .journey-map { min-height: 340px; padding: 1rem; }
+  .map-legend { font-size: .62rem; }
+  .skills-grid, .achievement-grid { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .project-content h3 { max-width: 78%; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-form, .contact-panel { transform: none; }
+  .api-notice { right: .75rem; bottom: .75rem; width: calc(100% - 1.5rem); font-size: .7rem; }
+  .back-to-top { right: .8rem; bottom: .8rem; }
+  .api-notice + main ~ .back-to-top { bottom: 7.3rem; }
+}
+
+@media (max-width: 390px) {
+  body { font-size: .96rem; }
+  .hero-actions .button { flex-basis: 100%; }
+  .social-row a { width: 44px; height: 44px; }
+  .role-sticker { right: -4%; font-size: .63rem; }
+  .opportunity-sticker { font-size: .61rem; }
+  .project-filter { gap: .55rem; }
+  .project-filter button { flex: 1 1 44%; padding-inline: .45rem; font-size: .68rem; }
+  .project-content { padding: 1.15rem; }
+  .project-actions .button { width: 100%; }
+  .contact-links a { font-size: .88rem; }
+  .footer nav { flex-wrap: wrap; justify-content: center; }
+}

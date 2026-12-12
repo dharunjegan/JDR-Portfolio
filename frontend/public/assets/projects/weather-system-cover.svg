@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">WEATHER INFORMATION SYSTEM project illustration</title><desc id="desc">A branded concept illustration for the WEATHER INFORMATION SYSTEM project.</desc>
+  <rect width="1600" height="1000" fill="#fbfaf4"/><g stroke="#d9d3c6" stroke-width="1" opacity=".7"><path d="M0 80h1600M0 160h1600M0 240h1600M0 320h1600M0 400h1600M0 480h1600M0 560h1600M0 640h1600M0 720h1600M0 800h1600M0 880h1600M80 0v1000M160 0v1000M240 0v1000M320 0v1000M400 0v1000M480 0v1000M560 0v1000M640 0v1000M720 0v1000M800 0v1000M880 0v1000M960 0v1000M1040 0v1000M1120 0v1000M1200 0v1000M1280 0v1000M1360 0v1000M1440 0v1000M1520 0v1000"/></g>
+  <circle cx="1450" cy="130" r="190" fill="#58d3e8"/><circle cx="110" cy="900" r="230" fill="#c7eee1"/>
+  <rect x="60" y="60" width="1480" height="880" rx="20" fill="none" stroke="#080808" stroke-width="14"/>
+  <rect x="130" y="125" width="1340" height="750" rx="30" fill="#fffdf8" stroke="#080808" stroke-width="12"/>
+  <g transform="translate(-245 25) scale(1.28)"><circle cx="875" cy="330" r="125" fill="#ffd93d" stroke="#080808" stroke-width="14"/><g stroke="#080808" stroke-width="14" stroke-linecap="round"><path d="M875 145v-65M875 580v65M690 330h-65M1125 330h65M745 200l-50-50M1005 200l50-50"/></g><path d="M720 610c-75 0-115-48-115-105 0-60 46-107 106-110 28-92 169-112 229-22 87-25 175 35 175 125 0 62-50 112-112 112Z" fill="#fff" stroke="#080808" stroke-width="14"/><path d="M790 675l-35 70M930 675l-35 70M1070 675l-35 70" stroke="#58d3e8" stroke-width="18" stroke-linecap="round"/></g>
+  <g fill="#c7eee1" stroke="#080808" stroke-width="9"><rect x="170" y="160" width="68" height="68"/><rect x="255" y="160" width="68" height="68" fill="#58d3e8"/><rect x="340" y="160" width="68" height="68" fill="#ffd93d"/></g>
+  <path d="M1180 810h210M1210 842h180M1160 874h220" stroke="#080808" stroke-width="13"/>
+  </svg>
