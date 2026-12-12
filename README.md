@@ -4,6 +4,8 @@ A full-stack portfolio for **J. Dharun Reddy**, built with React, Express and Mo
 
 **Live frontend:** [https://jdr-portfolio-psi.vercel.app](https://jdr-portfolio-psi.vercel.app)
 
+**Live API:** [https://jdr-portfolio-api.onrender.com/api/health](https://jdr-portfolio-api.onrender.com/api/health)
+
 ![Portfolio home page](docs/screenshots/portfolio-home.png)
 
 ![Verified projects section](docs/screenshots/portfolio-projects.png)
