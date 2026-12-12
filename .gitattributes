@@ -1,10 +1,11 @@
 # Keep GitHub language statistics focused on application source code.
+*.js linguist-language=JavaScript linguist-detectable=true
 docs/** linguist-documentation
 frontend/public/assets/** linguist-generated
 frontend/public/*.svg linguist-generated
-*.svg linguist-vendored
-*.css linguist-vendored
-*.html linguist-vendored
+*.svg linguist-vendored linguist-detectable=false
+*.css linguist-vendored linguist-detectable=false
+*.html linguist-vendored linguist-detectable=false
 frontend/src/**/*.js linguist-detectable=true
 backend/**/*.js linguist-detectable=true
 scripts/**/*.js linguist-detectable=true
