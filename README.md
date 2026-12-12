@@ -2,6 +2,18 @@
 
 A full-stack portfolio for **J. Dharun Reddy**, built with React, Express and MongoDB. The visual system uses bold borders, offset shadows, a warm paper grid and bright cyan, yellow, pink and mint accents. The content is grounded in the supplied résumé and the source code in Dharun's public GitHub repositories.
 
+## MERN Technology Stack
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Frontend:** React.js  
+**Backend:** Node.js + Express.js  
+**Database:** MongoDB with Mongoose  
+**Primary language:** JavaScript
+
 **Live frontend:** [https://jdr-portfolio-psi.vercel.app](https://jdr-portfolio-psi.vercel.app)
 
 **Live API:** [https://jdr-portfolio-api.onrender.com/api/health](https://jdr-portfolio-api.onrender.com/api/health)
