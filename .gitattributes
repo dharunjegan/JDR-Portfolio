@@ -1,5 +1,11 @@
 # Display only JavaScript in GitHub's Languages panel.
 * linguist-detectable=false
-*.js linguist-detectable=true linguist-language=JavaScript
-*.mjs linguist-detectable=true linguist-language=JavaScript
-*.cjs linguist-detectable=true linguist-language=JavaScript
+**/* linguist-detectable=false
+frontend/src/*.js linguist-detectable=true linguist-language=JavaScript
+frontend/src/**/*.js linguist-detectable=true linguist-language=JavaScript
+backend/*.js linguist-detectable=true linguist-language=JavaScript
+backend/**/*.js linguist-detectable=true linguist-language=JavaScript
+scripts/*.js linguist-detectable=true linguist-language=JavaScript
+**/*.html linguist-detectable=false
+**/*.css linguist-detectable=false
+**/*.svg linguist-detectable=false
