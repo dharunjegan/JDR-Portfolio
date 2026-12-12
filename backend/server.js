@@ -3,6 +3,7 @@ const app = require("./app");
 const env = require("./config/env");
 const { connectDatabase } = require("./config/database");
 
+// Express API entry point for the JDR MERN portfolio.
 let server;
 
 async function start() {
